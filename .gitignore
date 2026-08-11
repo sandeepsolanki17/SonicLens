@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Node
+node_modules/
+dist/
+npm-debug.log*
+
+# Env
+.env
+
+# Model artifacts (regenerated via build_artifacts.py)
+backend/app/data/artifacts/
+
+# OS / editor
+.DS_Store
+*.log
+.vscode/
+.idea/
